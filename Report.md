@@ -42,8 +42,10 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 ![Screenshot 2025-04-02 220402](https://github.com/user-attachments/assets/b30c546f-97d7-4135-911e-e25a6b0b97f1)
 *Figure 2: Our block code for the first app.*
+
 ![Screenshot 2025-04-02 215455](https://github.com/user-attachments/assets/3084d647-2d86-4a74-9b14-9cc718171efa)
 * Figure 3: A section of our modified block code to use the list picker to connect to the Bluetooth receiver for Part 2*
+
 ***
 ## Test Equipment
 ***
